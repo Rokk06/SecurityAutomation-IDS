@@ -29,8 +29,8 @@ This logic mirrors how basic intrusion detection systems identify abnormal patte
 4. Run the IDS script:
 5. Observe the output in the terminal, including alerts for suspicious activity.
 
-## Screenshots
-Screenshots demonstrating the IDS running and triggering alerts are included in the `screenshots` folder.
+## Screenshot
+A screenshot demonstrating the IDS running and triggering alerts are included in the `ids_running.png` folder.
 
 ## Disclaimer
 This project is intended for educational purposes only. It simulates intrusion detection logic and does not monitor real network traffic.
